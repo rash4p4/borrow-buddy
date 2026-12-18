@@ -1,0 +1,6 @@
+{
+  "name": "Borrow Buddy",
+  "description": "A free peer-to-peer borrowing and lending Android application built with Java, XML, and Material Components.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

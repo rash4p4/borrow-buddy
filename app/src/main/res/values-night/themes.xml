@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BorrowBuddy" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/bb_dark_primary</item>
+        <item name="colorOnPrimary">@color/bb_dark_on_primary</item>
+        <item name="colorPrimaryContainer">@color/bb_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/bb_dark_on_primary_container</item>
+
+        <item name="colorSecondary">@color/bb_dark_secondary</item>
+        <item name="colorOnSecondary">@color/bb_dark_on_secondary</item>
+
+        <item name="android:colorBackground">@color/bb_dark_background</item>
+        <item name="colorSurface">@color/bb_dark_surface</item>
+        <item name="colorSurfaceVariant">@color/bb_dark_surface_variant</item>
+        <item name="colorOnSurface">@color/bb_dark_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/bb_dark_on_surface_variant</item>
+        <item name="colorOutline">@color/bb_dark_outline</item>
+        <item name="colorError">@color/bb_error</item>
+        <item name="colorOnError">@color/bb_on_error</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

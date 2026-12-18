@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Borrow Buddy</string>
+    <string name="app_tagline">Share freely. Borrow smartly.</string>
+    <string name="app_subtitle_free">100% Free Peer-to-Peer Campus &amp; Community Sharing</string>
+
+    <!-- Bottom Navigation Labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_browse">Browse</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_logo_description">Borrow Buddy Logo</string>
+    <string name="splash_loading_status">Preparing your sharing workspace…</string>
+
+    <!-- Authentication Screens -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to borrow or lend items for free</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_department">Campus / Neighborhood</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="login_no_account">New to Borrow Buddy? Register</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join your campus &amp; community sharing circle</string>
+    <string name="register_have_account">Already have an account? Sign In</string>
+    <string name="error_email_required">Please enter a valid email address.</string>
+    <string name="error_password_length">Password must be at least 6 characters.</string>
+    <string name="error_name_required">Please enter your full name.</string>
+    <string name="error_phone_required">Please enter a valid phone number.</string>
+    <string name="error_password_mismatch">Passwords do not match.</string>
+    <string name="error_invalid_credentials">Invalid email or password. Please register first or check your details.</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting_format">Hello, %1$s</string>
+    <string name="home_badge_free">Always 100% Free • Zero Deposits</string>
+    <string name="home_title">Share &amp; Borrow Nearby</string>
+    <string name="home_section_quick_actions">Quick Actions</string>
+    <string name="home_section_recent">Recently Added Items</string>
+    <string name="action_add_item">Add Item</string>
+    <string name="action_my_listings">My Listings</string>
+    <string name="action_my_borrowings">My Borrowings</string>
+    <string name="action_history">History</string>
+    <string name="btn_see_all">See All</string>
+
+    <!-- Browse Screen -->
+    <string name="browse_title">Browse Items</string>
+    <string name="hint_search_items">Search books, calculators, tools…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_books">Books</string>
+    <string name="filter_electronics">Electronics</string>
+    <string name="filter_calculators">Calculators</string>
+    <string name="filter_tools">Tools</string>
+    <string name="filter_sports">Sports</string>
+    <string name="empty_browse_message">No matching items found. Try another category or keyword.</string>
+
+    <!-- Item Details Screen -->
+    <string name="item_detail_title">Item Details</string>
+    <string name="status_available">Available</string>
+    <string name="status_borrowed">Currently Borrowed</string>
+    <string name="status_unavailable">Unavailable</string>
+    <string name="label_owner_by">Listed by %1$s</string>
+    <string name="label_description">Description</string>
+    <string name="label_free_borrow">Free to Borrow • No Fees or Deposits</string>
+    <string name="hint_return_date">Expected Return Date (e.g. 2026-12-24)</string>
+    <string name="btn_request_borrow">Request to Borrow</string>
+    <string name="msg_own_item_notice">This is your own listing.</string>
+    <string name="msg_item_unavailable_notice">This item is currently unavailable for borrowing.</string>
+    <string name="msg_request_sent">Borrow request sent to %1$s!</string>
+    <string name="error_return_date_required">Please enter an expected return date.</string>
+
+    <!-- Add / Edit Item Screen -->
+    <string name="add_item_title">List a Free Item</string>
+    <string name="edit_item_title">Edit Item</string>
+    <string name="hint_item_title">Item Name (e.g., Casio fx-991EX)</string>
+    <string name="hint_item_category">Category</string>
+    <string name="hint_item_description">Condition, pickup details, and notes</string>
+    <string name="label_item_available">Available for borrowing</string>
+    <string name="label_photo_placeholder">Add an item photo (optional)</string>
+    <string name="btn_select_photo">Choose Photo</string>
+    <string name="btn_remove_photo">Remove Photo</string>
+    <string name="label_photo_selected">Photo selected and ready to upload</string>
+    <string name="label_photo_uploading">Uploading photo…</string>
+    <string name="btn_save_item">Publish Item</string>
+    <string name="btn_update_item">Save Changes</string>
+    <string name="msg_item_saved">Item published to Borrow Buddy!</string>
+    <string name="error_item_title_required">Please enter an item name.</string>
+    <string name="error_item_desc_required">Please enter a short description.</string>
+
+    <!-- My Listings Screen -->
+    <string name="my_listings_title">My Listings</string>
+    <string name="empty_my_listings">You have not listed any items yet. Tap + Add Item to share one.</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+    <string name="msg_item_deleted">Listing removed.</string>
+    <string name="error_delete_active_item">Cannot delete an item while it is actively borrowed.</string>
+
+    <!-- Borrow Requests Screen -->
+    <string name="requests_title">Borrow Requests</string>
+    <string name="tab_incoming_requests">Incoming</string>
+    <string name="tab_outgoing_requests">Sent by Me</string>
+    <string name="btn_approve">Approve</string>
+    <string name="btn_reject">Reject</string>
+    <string name="empty_requests">No borrow requests in this tab yet.</string>
+    <string name="msg_request_approved">Request approved! Active borrowing started.</string>
+    <string name="msg_request_rejected">Request rejected.</string>
+
+    <!-- My Borrowings Screen -->
+    <string name="my_borrowings_title">My Borrowings</string>
+    <string name="btn_mark_returned">Mark Returned</string>
+    <string name="empty_borrowings">You have no active borrowed items right now.</string>
+    <string name="msg_item_returned">Item marked as returned and is now available again.</string>
+
+    <!-- Borrowing History Screen -->
+    <string name="history_title">Borrowing &amp; Lending History</string>
+    <string name="filter_history_all">All</string>
+    <string name="filter_history_borrowed">Borrowed</string>
+    <string name="filter_history_lent">Lent</string>
+    <string name="filter_history_pending">Pending</string>
+    <string name="filter_history_returned">Returned</string>
+    <string name="empty_history">No borrowing or lending activity matches this filter.</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">My Profile</string>
+    <string name="label_listings_count">Items Listed</string>
+    <string name="label_borrowed_count">Active Borrows</string>
+    <string name="btn_edit_profile">Edit Profile</string>
+    <string name="btn_logout">Log Out</string>
+    <string name="msg_profile_updated">Profile updated.</string>
+
+    <!-- Server Configuration & Online Sync (Milestone 5) -->
+    <string name="btn_server_settings">Server Settings</string>
+    <string name="server_settings_title">Tomcat Server Settings</string>
+    <string name="hint_server_url">Base URL (e.g. http://10.0.2.2:8080/borrow-buddy)</string>
+    <string name="label_use_local_sqlite">Use local offline SQLite instead of Tomcat server</string>
+    <string name="btn_test_connection">Test Connection</string>
+    <string name="msg_server_connected">Connected to Borrow Buddy backend!</string>
+    <string name="msg_server_saved">Server settings saved.</string>
+    <string name="error_server_url_invalid">Please enter a valid http:// or https:// server URL.</string>
+    <string name="error_network_connection">Could not reach server. Check Tomcat and Server Settings.</string>
+</resources>

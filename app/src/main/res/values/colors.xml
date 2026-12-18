@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Palette: Deep Teal -->
+    <color name="bb_primary">#0F766E</color>
+    <color name="bb_on_primary">#FFFFFF</color>
+    <color name="bb_primary_container">#CCFBF1</color>
+    <color name="bb_on_primary_container">#042F2E</color>
+
+    <!-- Secondary Brand Palette: Warm Amber -->
+    <color name="bb_secondary">#D97706</color>
+    <color name="bb_on_secondary">#FFFFFF</color>
+    <color name="bb_secondary_container">#FEF3C7</color>
+    <color name="bb_on_secondary_container">#451A03</color>
+
+    <!-- Surfaces & Neutrals (Light) -->
+    <color name="bb_background">#F7FAF9</color>
+    <color name="bb_surface">#FFFFFF</color>
+    <color name="bb_surface_variant">#E8F0EE</color>
+    <color name="bb_on_surface">#132320</color>
+    <color name="bb_on_surface_variant">#4B635E</color>
+    <color name="bb_outline">#CBD8D4</color>
+
+    <!-- Surfaces & Neutrals (Dark) -->
+    <color name="bb_dark_primary">#5EEAD4</color>
+    <color name="bb_dark_on_primary">#003733</color>
+    <color name="bb_dark_primary_container">#0D4F49</color>
+    <color name="bb_dark_on_primary_container">#99F6E4</color>
+    <color name="bb_dark_secondary">#FBBF24</color>
+    <color name="bb_dark_on_secondary">#451A03</color>
+    <color name="bb_dark_background">#0E1514</color>
+    <color name="bb_dark_surface">#16201E</color>
+    <color name="bb_dark_surface_variant">#22302D</color>
+    <color name="bb_dark_on_surface">#E4ECEA</color>
+    <color name="bb_dark_on_surface_variant">#B2C4BF</color>
+    <color name="bb_dark_outline">#3B4D49</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="bb_error">#BA1A1A</color>
+    <color name="bb_on_error">#FFFFFF</color>
+    <color name="bb_success">#15803D</color>
+    <color name="bb_splash_bg">#07746E</color>
+</resources>
